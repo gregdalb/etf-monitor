@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T15:28:26.130689+00:00",
+  "updated": "2026-12-04T22:50:19.347953+00:00",
   "etfs": [
     {
       "name": "MSCI World",
@@ -55,21 +55,20 @@
       "name": "MSCI Emerging Markets",
       "ticker": "IS3N.DEX",
       "isin": "IE00B4L5YC18",
-      "price": 45.93,
+      "price": 44.88,
       "currency": "EUR",
-      "change_pct": 1.56,
-      "ma20": 43.93,
-      "diff_pct": 4.55,
-      "rsi": 52.9,
-      "score": -2,
-      "signal": "red",
-      "label": "Eher teuer",
+      "change_pct": -2.27,
+      "ma20": 43.98,
+      "diff_pct": 2.06,
+      "rsi": 51.7,
+      "score": 0,
+      "signal": "neutral",
+      "label": "Neutral",
       "reasons": [
-        "Kurs 4.6% über MA20",
-        "RSI 52.9 – neutral"
+        "Kurs nahe MA20 (+2.1%)",
+        "RSI 51.7 – neutral"
       ],
       "closes": [
-        45.507,
         45.329,
         46.054,
         46.509,
@@ -98,7 +97,8 @@
         45.067,
         45.67,
         45.221,
-        45.926
+        45.926,
+        44.883
       ]
     }
   ],
