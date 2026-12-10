@@ -1,25 +1,24 @@
 {
-  "updated": "2026-12-09T21:52:09.121042+00:00",
+  "updated": "2026-12-10T23:38:16.722176+00:00",
   "etfs": [
     {
       "name": "MSCI World",
       "ticker": "SPPW.DEX",
       "isin": "IE00BFY0GT14",
-      "price": 46.66,
+      "price": 46.94,
       "currency": "EUR",
-      "change_pct": -0.12,
-      "ma20": 46.79,
-      "diff_pct": -0.27,
-      "rsi": 50.9,
+      "change_pct": 0.59,
+      "ma20": 46.74,
+      "diff_pct": 0.42,
+      "rsi": 53.0,
       "score": 0,
       "signal": "neutral",
       "label": "Neutral",
       "reasons": [
-        "Kurs nahe MA20 (-0.3%)",
-        "RSI 50.9 – neutral"
+        "Kurs nahe MA20 (+0.4%)",
+        "RSI 53.0 – neutral"
       ],
       "closes": [
-        48.182,
         48.105,
         47.456,
         47.523,
@@ -48,7 +47,8 @@
         47.889,
         47.416,
         46.718,
-        46.664
+        46.664,
+        46.939
       ]
     },
     {
@@ -57,20 +57,18 @@
       "isin": "IE00B4L5YC18",
       "price": 43.9,
       "currency": "EUR",
-      "change_pct": 0.06,
-      "ma20": 43.92,
-      "diff_pct": -0.04,
-      "rsi": 52.0,
+      "change_pct": -1.25,
+      "ma20": 43.76,
+      "diff_pct": 0.32,
+      "rsi": 59.8,
       "score": 0,
       "signal": "neutral",
       "label": "Neutral",
       "reasons": [
-        "Kurs nahe MA20 (-0.0%)",
-        "RSI 52.0 – neutral"
+        "Kurs nahe MA20 (+0.3%)",
+        "RSI 59.8 – neutral"
       ],
       "closes": [
-        46.509,
-        45.948,
         44.964,
         45.386,
         44.722,
@@ -98,6 +96,8 @@
         45.926,
         44.883,
         43.872,
+        43.898,
+        44.452,
         43.898
       ]
     }
