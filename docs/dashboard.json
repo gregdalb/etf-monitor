@@ -1,25 +1,24 @@
 {
-  "updated": "2026-12-15T02:56:07.179589+00:00",
+  "updated": "2026-12-16T02:42:00.385177+00:00",
   "etfs": [
     {
       "name": "MSCI World",
       "ticker": "SPPW.DEX",
       "isin": "IE00BFY0GT14",
-      "price": 46.14,
+      "price": 45.44,
       "currency": "EUR",
-      "change_pct": -0.38,
-      "ma20": 46.51,
-      "diff_pct": -0.81,
-      "rsi": 54.3,
-      "score": 0,
-      "signal": "neutral",
-      "label": "Neutral",
+      "change_pct": -1.52,
+      "ma20": 46.46,
+      "diff_pct": -2.21,
+      "rsi": 55.7,
+      "score": 1,
+      "signal": "yellow",
+      "label": "Leicht günstig",
       "reasons": [
-        "Kurs nahe MA20 (-0.8%)",
-        "RSI 54.3 – neutral"
+        "Kurs 2.2% unter MA20 (leicht)",
+        "RSI 55.7 – neutral"
       ],
       "closes": [
-        47.181,
         47.736,
         46.723,
         46.55,
@@ -48,28 +47,28 @@
         46.939,
         46.396,
         46.316,
-        46.14
+        46.14,
+        45.437
       ]
     },
     {
       "name": "MSCI Emerging Markets",
       "ticker": "IS3N.DEX",
       "isin": "IE00B4L5YC18",
-      "price": 43.75,
+      "price": 42.88,
       "currency": "EUR",
-      "change_pct": -0.45,
-      "ma20": 43.68,
-      "diff_pct": 0.16,
-      "rsi": 57.6,
-      "score": 0,
-      "signal": "neutral",
-      "label": "Neutral",
+      "change_pct": -1.99,
+      "ma20": 43.66,
+      "diff_pct": -1.79,
+      "rsi": 60.3,
+      "score": 1,
+      "signal": "yellow",
+      "label": "Leicht günstig",
       "reasons": [
-        "Kurs nahe MA20 (+0.2%)",
-        "RSI 57.6 – neutral"
+        "Kurs 1.8% unter MA20 (leicht)",
+        "RSI 60.3 – neutral"
       ],
       "closes": [
-        44.722,
         45.06,
         43.347,
         43.85,
@@ -98,7 +97,8 @@
         44.452,
         43.898,
         43.943,
-        43.747
+        43.747,
+        42.876
       ]
     }
   ],
