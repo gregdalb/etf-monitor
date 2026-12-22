@@ -1,25 +1,24 @@
 {
-  "updated": "2026-12-21T23:20:00.636379+00:00",
+  "updated": "2026-12-22T14:41:27.869063+00:00",
   "etfs": [
     {
       "name": "MSCI World",
       "ticker": "SPPW.DEX",
       "isin": "IE00BFY0GT14",
-      "price": 47.55,
+      "price": 47.74,
       "currency": "EUR",
-      "change_pct": 1.84,
-      "ma20": 46.55,
-      "diff_pct": 2.14,
-      "rsi": 54.0,
+      "change_pct": 0.4,
+      "ma20": 46.62,
+      "diff_pct": 2.39,
+      "rsi": 51.8,
       "score": 0,
       "signal": "neutral",
       "label": "Neutral",
       "reasons": [
-        "Kurs nahe MA20 (+2.1%)",
-        "RSI 54.0 – neutral"
+        "Kurs nahe MA20 (+2.4%)",
+        "RSI 51.8 – neutral"
       ],
       "closes": [
-        46.986,
         47.048,
         47.905,
         48.142,
@@ -48,7 +47,8 @@
         45.437,
         45.333,
         46.69,
-        47.547
+        47.547,
+        47.738
       ]
     },
     {
